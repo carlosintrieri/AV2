@@ -351,12 +351,6 @@ Este projeto é privado e de uso interno.
 
 ---
 
-## 🆘 Suporte
-
-Para dúvidas ou sugestões, consulte a documentação completa no PDF anexo.
-
----
-
 **🛫 AEROCODE - Gestão de Produção Aeronáutica de Excelência**
 
 ---
