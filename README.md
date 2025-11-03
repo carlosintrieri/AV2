@@ -4,6 +4,11 @@
 
 **AEROCODE** é um sistema completo de gestão de produção aeronáutica desenvolvido em React como uma Single Page Application (SPA). O sistema permite o acompanhamento em tempo real da fabricação de aeronaves, monitoramento de métricas operacionais, gestão de recursos e alertas de produção.
 
+
+### ATENÇÃO: para abrir o PDF da atividade, clique com o botão direito no Visual Code e em "Reveal in File Explorer". Ele abrirá no Explorer, possível de ser visto normalmente!
+
+
+
 ### 🎯 Atividade Avaliativa 2 - Desenvolvimento de GUI Web
 
 Este projeto foi desenvolvido como parte da **Atividade de Avaliação Individual 2**, ministrada pelo Prof. Dr. Gerson Penha, com os seguintes objetivos:
