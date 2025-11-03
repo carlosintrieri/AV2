@@ -17,7 +17,7 @@ Este projeto foi desenvolvido como parte da **Atividade de Avaliação Individua
 
 ## 🎯 User Flow - Documentação Visual
 
-O fluxo de navegação do sistema está documentado no **relatório de wireframes** (`Relatorio_Aerocode.pdf`), que ilustra visualmente como o usuário navega pelas diferentes seções:
+O fluxo de navegação do sistema está documentado no **relatório de wireframes** (`Relatorio_Aerocode_CarlosIntrieri.pdf`), que ilustra visualmente como o usuário navega pelas diferentes seções:
 
 ### 📊 Diagrama de Fluxo:
 
@@ -337,7 +337,7 @@ getDashboardMetrics() → {
 ## 📄 Documentação Adicional
 
 ### Wireframes e User Flow:
-📎 **Arquivo:** `Relatorio_Wireframes_GUI_Aerocode_COMPLETO.pdf`
+📎 **Arquivo:** `Relatorio_Aerocode_CarlosIntrieri.pdf`
 - **Seção 1-4**: Introdução, Requisitos, Público-alvo, Objetivos
 - **Seção 5**: Wireframes das telas (baixa fidelidade)
 - **Seção 6**: User Flow completo (diagrama com setas)
@@ -346,7 +346,7 @@ getDashboardMetrics() → {
 - **Seção 9**: Tecnologias utilizadas
 
 ### Wireframes Visuais:
-📎 **Arquivo:** `Relatorio_Aerocode_LETRAS_GIGANTES.pdf`
+📎 **Arquivo:** `Relatorio_Aerocode_CarlosIntrieri.pdf`
 - **Páginas 8-12**: Wireframes visuais de cada tela
 - **Página 13**: User Flow visual com caixas coloridas e setas
 
@@ -363,7 +363,7 @@ getDashboardMetrics() → {
 - [x] Hierarquia de informações
 - [x] Justificativas de design
 
-**Arquivo gerado:** `Relatorio_Wireframes_GUI_Aerocode_COMPLETO.pdf`
+**Arquivo gerado:** `Relatorio_Aerocode_CarlosIntrieri.pdf`
 
 ### ✅ Etapa 2: Aplicação React (CONCLUÍDO)
 - [x] Single Page Application (SPA)
@@ -394,7 +394,7 @@ getDashboardMetrics() → {
 ## 📦 Entregáveis da Atividade
 
 ### 1. Relatório PDF Completo ✅
-- **Arquivo:** `Relatorio_Wireframes_GUI_Aerocode_COMPLETO.pdf`
+- **Arquivo:** `Relatorio_Aerocode_CarlosIntrieri.pdf`
 - **Conteúdo:** 
   - Introdução
   - Análise de requisitos (funcionais e não-funcionais)
@@ -408,7 +408,7 @@ getDashboardMetrics() → {
   - Conclusão e próximos passos
 
 ### 2. Wireframes Visuais ✅
-- **Arquivo:** `Relatorio_Aerocode_LETRAS_GIGANTES.pdf`
+- **Arquivo:** `Relatorio_Aerocode_CarlosIntrieri.pdf`
 - **Conteúdo:**
   - Páginas 8-12: Wireframes de cada tela
   - Página 13: User Flow com diagrama visual
