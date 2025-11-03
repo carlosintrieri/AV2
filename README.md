@@ -8,7 +8,7 @@
 
 ## 🎯 User Flow - Documentação Visual
 
-O fluxo de navegação do sistema está documentado no **relatório de wireframes** (`Relatorio_Aerocode_DEFINITIVO.pdf` - Página 13), que ilustra visualmente como o usuário navega pelas diferentes seções:
+O fluxo de navegação do sistema está documentado no **relatório de wireframes** (`Relatorio_Aerocode.pdf` - Página 13), que ilustra visualmente como o usuário navega pelas diferentes seções:
 
 ### 📊 Diagrama de Fluxo:
                    ┌─────────────────┐
