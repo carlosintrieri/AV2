@@ -2,40 +2,50 @@
 
 ## 📋 Sobre o Projeto
 
-**AEROCODE** é um sistema completo de gestão de produção aeronáutica desenvolvido em React. O sistema permite o acompanhamento em tempo real da fabricação de aeronaves, monitoramento de métricas operacionais, gestão de recursos e alertas de produção.
+**AEROCODE** é um sistema completo de gestão de produção aeronáutica desenvolvido em React como uma Single Page Application (SPA). O sistema permite o acompanhamento em tempo real da fabricação de aeronaves, monitoramento de métricas operacionais, gestão de recursos e alertas de produção.
+
+### 🎯 Atividade Avaliativa 2 - Desenvolvimento de GUI Web
+
+Este projeto foi desenvolvido como parte da **Atividade de Avaliação Individual 2**, ministrada pelo Prof. Dr. Gerson Penha, com os seguintes objetivos:
+
+1. ✅ Criação de wireframes do sistema (baixa fidelidade e user flow)
+2. ✅ Desenvolvimento de interface gráfica web (GUI)
+3. ✅ Implementação como Single Page Application (SPA) em React
+4. ✅ Protótipo navegável sem backend
 
 ---
 
 ## 🎯 User Flow - Documentação Visual
 
-O fluxo de navegação do sistema está documentado no **relatório de wireframes** (`Relatorio_Aerocode.pdf` - Página 13), que ilustra visualmente como o usuário navega pelas diferentes seções:
+O fluxo de navegação do sistema está documentado no **relatório de wireframes** (`Relatorio_Aerocode.pdf`), que ilustra visualmente como o usuário navega pelas diferentes seções:
 
 ### 📊 Diagrama de Fluxo:
-                   ┌─────────────────┐
-                   │      🔵 LOGIN    │
-                   │   Tela Inicial   │
-                   └────────┬─────────┘
-                            │
-                            │ Autenticação
-                            ▼
-                   ┌─────────────────┐
-                   │    🟢 DASHBOARD  │
-                   │    Visão Geral   │
-                   └──────┬─────┬─────┘
-                          │     │
-                          │     │
-                ┌─────────▼┐   ┌──────────────┐
-                │  🟡PROJETOS │   │   🟣 RECURSOS  │
-                │  Aeronaves │   │   Materiais   │
-                └──────┬─────┘   └──────┬───────┘
-                       │               │
-                       │   Selecionar  │
-                       ▼               ▼
-                   ┌──────────────────────────┐
-                   │        🔴 DETALHES       │
-                   │         Produção         │
-                   └──────────────────────────┘
 
+```
+┌─────────────────┐
+│   🔵 LOGIN      │
+│  Tela Inicial   │
+└────────┬────────┘
+         │ Autenticação
+         ▼
+┌─────────────────┐
+│ 🟢 DASHBOARD    │
+│  Visão Geral    │
+└────┬───────┬────┘
+     │       │
+     │       │
+┌────▼─────┐ │ ┌──────▼─────┐
+│🟡PROJETOS│ │ │🟣 RECURSOS │
+│Aeronaves │ │ │  Materiais │
+└────┬─────┘ │ └────────────┘
+     │       │
+     │Selecionar
+     ▼
+┌─────────────────┐
+│  🔴 DETALHES    │
+│    Produção     │
+└─────────────────┘
+```
 
 ---
 
@@ -126,6 +136,8 @@ Visão detalhada de cada aeronave:
 ### 📂 Estrutura de Pastas:
 ```
 aerocode/
+├── public/
+│   └── index.html
 ├── src/
 │   ├── App.jsx                 # Rotas principais
 │   ├── App.css                 # Estilos globais (Tailwind)
@@ -140,7 +152,9 @@ aerocode/
 │   │   └── Resources.jsx       # 🟣 Gestão de recursos
 │   └── context/
 │       └── ProjectContext.jsx  # Estado global
-└── package.json
+├── package.json
+├── tailwind.config.js
+└── README.md
 ```
 
 ---
@@ -193,20 +207,27 @@ Projects (adiciona) → Context → Dashboard (atualiza métricas)
 ### Instalação:
 
 ```bash
-# Clone o repositório
-git clone https://github.com/carlosintrieri/AV2.git
-
-# Entre na pasta
+# 1. Clone o repositório ou extraia os arquivos
 cd aerocode
 
-# Instale as dependências
+# 2. Instale as dependências
 npm install
 
-# Execute o projeto
+# 3. Execute o projeto em modo desenvolvimento
 npm start
 ```
 
 O sistema estará disponível em: **http://localhost:3000**
+
+### Build para Produção:
+
+```bash
+# Gerar build otimizado
+npm run build
+
+# Servir build em produção (requer servidor HTTP)
+npx serve -s build
+```
 
 ---
 
@@ -313,41 +334,136 @@ getDashboardMetrics() → {
 
 ---
 
-## 🎯 Próximos Passos (Roadmap)
-
-- [ ] Implementar autenticação real (JWT)
-- [ ] Backend com Node.js + Express
-- [ ] Banco de dados (MongoDB/PostgreSQL)
-- [ ] Sistema de notificações em tempo real
-- [ ] Relatórios em PDF
-- [ ] Dashboard analytics avançado
-- [ ] Módulo de controle de qualidade
-- [ ] Integração com APIs de fornecedores
-
----
-
 ## 📄 Documentação Adicional
 
 ### Wireframes e User Flow:
-📎 **Arquivo:** `Relatorio_Aerocode_DEFINITIVO.pdf`
-- Página 8-12: Wireframes das telas
-- **Página 13**: User Flow completo
+📎 **Arquivo:** `Relatorio_Wireframes_GUI_Aerocode_COMPLETO.pdf`
+- **Seção 1-4**: Introdução, Requisitos, Público-alvo, Objetivos
+- **Seção 5**: Wireframes das telas (baixa fidelidade)
+- **Seção 6**: User Flow completo (diagrama com setas)
+- **Seção 7**: Hierarquia de informações
+- **Seção 8**: Justificativas de design
+- **Seção 9**: Tecnologias utilizadas
 
-### Componentes:
-- **Header.jsx**: Navegação principal com logo e menu
-- **ProjectContext.jsx**: Gerenciamento de estado global
+### Wireframes Visuais:
+📎 **Arquivo:** `Relatorio_Aerocode_LETRAS_GIGANTES.pdf`
+- **Páginas 8-12**: Wireframes visuais de cada tela
+- **Página 13**: User Flow visual com caixas coloridas e setas
 
 ---
 
-## 👥 Autor
+## 🎯 Requisitos da Atividade
 
-Desenvolvido como parte do sistema de gestão aeronáutica AEROCODE.
+### ✅ Etapa 1: Relatório PDF (CONCLUÍDO)
+- [x] Wireframes de baixa fidelidade
+- [x] Descrição de requisitos
+- [x] Análise de público-alvo
+- [x] Objetivos do projeto
+- [x] Fluxo de navegação (user flow)
+- [x] Hierarquia de informações
+- [x] Justificativas de design
+
+**Arquivo gerado:** `Relatorio_Wireframes_GUI_Aerocode_COMPLETO.pdf`
+
+### ✅ Etapa 2: Aplicação React (CONCLUÍDO)
+- [x] Single Page Application (SPA)
+- [x] Framework React
+- [x] Protótipo navegável
+- [x] Sem backend (frontend only)
+- [x] Compatível com Windows 10+, Ubuntu 24.04+
+
+**Pasta do projeto:** `aerocode/`
 
 ---
 
-## 📝 Licença
+## 💻 Compatibilidade
 
-Este projeto é privado e de uso interno.
+### Sistemas Operacionais:
+- ✅ Windows 10 ou superior
+- ✅ Linux Ubuntu 24.04.03 ou superior
+- ✅ Distribuições Linux derivadas do Ubuntu
+
+### Navegadores:
+- ✅ Google Chrome (90+)
+- ✅ Mozilla Firefox (88+)
+- ✅ Microsoft Edge (90+)
+- ✅ Safari (14+)
+
+---
+
+## 📦 Entregáveis da Atividade
+
+### 1. Relatório PDF Completo ✅
+- **Arquivo:** `Relatorio_Wireframes_GUI_Aerocode_COMPLETO.pdf`
+- **Conteúdo:** 
+  - Introdução
+  - Análise de requisitos (funcionais e não-funcionais)
+  - Perfil de público-alvo detalhado
+  - Objetivos gerais e específicos
+  - Descrição dos wireframes
+  - Fluxo de navegação completo
+  - Hierarquia de informações por tela
+  - Justificativas de design (arquitetura, visual, UX)
+  - Tecnologias utilizadas
+  - Conclusão e próximos passos
+
+### 2. Wireframes Visuais ✅
+- **Arquivo:** `Relatorio_Aerocode_LETRAS_GIGANTES.pdf`
+- **Conteúdo:**
+  - Páginas 8-12: Wireframes de cada tela
+  - Página 13: User Flow com diagrama visual
+
+### 3. Código React Completo ✅
+- **Pasta:** `aerocode/`
+- **Estrutura:**
+  - `src/pages/` - 5 telas principais
+  - `src/components/` - Header reutilizável
+  - `src/context/` - Estado global
+  - `package.json` - Dependências
+  - `README.md` - Este arquivo
+
+---
+
+## 🎓 Informações Acadêmicas
+
+**Atividade:** Avaliação Individual 2  
+**Professor:** Eng. Dr. Gerson Penha  
+**Disciplina:** [Desenvolvimento de Interfaces Gráficas / Web Design]  
+**Instituição:** [Sua Instituição]  
+**Data de Entrega:** [Inserir data]
+
+---
+
+## 🔐 Credenciais de Teste
+
+Como o sistema não possui backend, qualquer email/senha pode ser utilizado para login:
+
+```
+Email: usuario@exemplo.com
+Senha: qualquer_senha
+```
+
+---
+
+## 🆘 Suporte e Dúvidas
+
+Para dúvidas sobre o projeto:
+1. Consulte o relatório PDF completo
+2. Revise os wireframes visuais
+3. Analise os comentários no código React
+
+---
+
+## 📝 Notas Importantes
+
+### Por que não tem backend?
+Conforme especificação da atividade, esta é a **Etapa 2** que consiste em desenvolver **apenas o front-end** como um protótipo navegável. O backend será implementado em etapas futuras.
+
+### Como os dados são gerenciados?
+Todos os dados estão **em memória** através do Context API. Ao recarregar a página, os dados retornam ao estado inicial (6 aeronaves pré-cadastradas).
+
+### Por que usar `:id` nas rotas sem backend?
+O `:id` é um **parâmetro de rota do React Router** (client-side), não um endpoint HTTP. O componente captura o ID da URL e busca os dados no Context (memória).
 
 ---
 
@@ -355,4 +471,4 @@ Este projeto é privado e de uso interno.
 
 ---
 
-**✈️ Voe alto com AEROCODE!**
+## ✈️ Voe alto com AEROCODE!
